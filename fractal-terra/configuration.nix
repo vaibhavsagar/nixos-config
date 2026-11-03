@@ -39,7 +39,7 @@
 
   # Use latest kernel.
   boot.kernelPackages = pkgs.linuxPackages_latest;
-  boot.kernelModules = [ "nct6775" "ntsync" ];
+  boot.kernelModules = [ "nct6775" "ntsync" "i2c-dev" "i2c-piix4" ];
 
   powerManagement.cpuFreqGovernor = "ondemand";
 
