@@ -1,5 +1,6 @@
 { config, pkgs, lib, ... }: {
   services.xserver.videoDrivers = [ "nvidia" ];
+  services.lact.enable = true;
 
   hardware.graphics.enable = true;
   hardware.graphics.enable32Bit = true;
