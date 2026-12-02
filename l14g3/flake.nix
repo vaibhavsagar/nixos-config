@@ -12,8 +12,8 @@
     microvm.url = "github:microvm-nix/microvm.nix";
     microvm.inputs.nixpkgs.follows = "nixpkgs";
 
-    # NixOS official package source, using the nixos-26.05 branch here
-    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
+    # NixOS official package source, using the nixos-26.11 branch here
+    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
 
     # obelisk.url = "github:obsidiansystems/obelisk/develop";
     # obelisk.flake = false;
