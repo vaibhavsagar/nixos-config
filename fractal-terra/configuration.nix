@@ -166,6 +166,7 @@
   programs.bash.completion.enable = true;
 
   programs.kdeconnect.enable = true;
+  programs.kde-pim.enable = false;
 
   # Allow unfree packages
   nixpkgs.config.allowUnfree = true;
