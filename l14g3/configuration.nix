@@ -139,6 +139,9 @@
   services.desktopManager.plasma6.enable = true;
   # services.input-remapper.enable = true;
   services.resolved.enable = true;
+  services.speechd.enable = lib.mkForce false;
+  systemd.user.services.orca.enable = false;
+  systemd.user.services.orca.wantedBy = lib.mkForce [];
   services.tailscale.enable = true;
   services.tailscale.useRoutingFeatures = "client";
 
@@ -211,6 +214,7 @@
   programs.kde-pim.enable = false;
   programs.dconf.enable = true;
   programs.virt-manager.enable = true;
+  programs.vlc.enable = true;
 
   # Allow unfree packages
   nixpkgs.config.allowUnfree = true;
@@ -284,6 +288,7 @@
     killall
     krita
     krusader
+    lm_sensors
     monitorets
     neovim
     neovim-qt
@@ -319,7 +324,6 @@
     spice-protocol
     virtio-win
     win-spice
-    vlc
     # wineWowPackages.staging
     # winetricks
     wezterm
