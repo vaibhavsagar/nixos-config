@@ -199,8 +199,10 @@
   environment.systemPackages = with pkgs; [
     agenix.packages.x86_64-linux.default
     atuin
+    cabal-install
     copyparty
     dust
+    haskellPackages.ghcid
     kdePackages.filelight
     git
     diff-so-fancy
@@ -214,6 +216,7 @@
     nix-output-monitor
     # openrgb
     powertop
+    ripgrep
     solaar
     vim-full
     wezterm
